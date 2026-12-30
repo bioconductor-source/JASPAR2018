@@ -1,0 +1,8 @@
+{
+  "filename": "JASPAR2018_1.1.1.tar.gz",
+  "maintainer": "Ge Tan <ge_tan@live.com>",
+  "package": "JASPAR2018",
+  "source_ver": "src/contrib/JASPAR2018_1.1.1.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/JASPAR2018_1.1.1.tar.gz",
+  "version": "1.1.1"
+}
